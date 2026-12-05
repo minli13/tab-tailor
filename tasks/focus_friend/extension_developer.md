@@ -1,0 +1,28 @@
+﻿# Focus Friend Extension Developer Task
+
+- **Task ID:** FF-EXT-001
+- **Project name:** Focus Friend
+- **Assigned agent:** Chrome Extension Developer
+- **Objective:** Implement Manifest V3 timer persistence and core local state for Focus Friend.
+- **Required inputs:**
+  - `TEAM_RULES.md`
+  - `agents/extension_developer.md`
+  - `outputs/focus_friend/requirements.md`
+  - `outputs/focus_friend/design_spec.md`
+  - `outputs/focus_friend/interface_contract.md`
+- **Dependencies:** UI/UX handoff complete; interface contract complete.
+- **Expected deliverables:**
+  - `outputs/focus_friend/extension/manifest.json`
+  - `outputs/focus_friend/extension/core.js`
+  - `outputs/focus_friend/extension/background.js`
+  - `outputs/focus_friend/extension/technical_notes.md`
+- **Acceptance criteria:**
+  - Manifest V3 loads unpacked.
+  - Only storage and minimal service-worker requirements are requested.
+  - Timer progress survives popup closure and browser inactivity using wall-clock timestamps.
+  - Start, pause, reset, settings, phase transitions, and one-time daily count increments work.
+  - Invalid persisted state falls back safely.
+  - Core exports and storage keys match the interface contract.
+- **Status:** DONE
+- **Revision number:** 0
+- **Completion notes:** Implemented the extension core and documented integration in `outputs/focus_friend/extension/manifest.json`, `outputs/focus_friend/extension/core.js`, `outputs/focus_friend/extension/background.js`, and `outputs/focus_friend/extension/technical_notes.md`. Uses `chrome.storage.local` and a service-worker alarm with wall-clock deadlines; settings and persisted state are validated. No automated or browser verification was run. Unpacked-load verification requires the frontend-owned popup files to be integrated.

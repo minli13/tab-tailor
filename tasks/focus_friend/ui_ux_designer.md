@@ -1,0 +1,24 @@
+# Focus Friend UI/UX Task
+
+- **Task ID:** FF-UI-001
+- **Project name:** Focus Friend
+- **Assigned agent:** UI/UX Designer
+- **Objective:** Create a complete visual and interaction specification for the Focus Friend Chrome extension popup.
+- **Required inputs:**
+  - `outputs/focus_friend/requirements.md`
+  - `TEAM_RULES.md`
+  - `agents/ui_ux_designer.md`
+- **Dependencies:** None
+- **Expected deliverables:**
+  - `outputs/focus_friend/design_spec.md`
+  - `outputs/focus_friend/cat_states.svg` or equivalent original cat artwork
+- **Acceptance criteria:**
+  - Covers compact popup layout and responsive behavior.
+  - Defines pink, lavender, sage green, and cream/default styling.
+  - Defines idle, focusing, resting, and completed cat states.
+  - Specifies timer, controls, settings, daily count, and encouragement UI.
+  - Includes accessibility requirements and interaction states.
+  - Defines identifiers or contracts needed by developers.
+- **Status:** IN_REVIEW
+- **Revision number:** 0
+- **Completion notes:** Created the complete popup design specification at `outputs/focus_friend/design_spec.md` and the original four-state cat artwork at `outputs/focus_friend/cat_states.svg`. Deliverables define exact element and cat state IDs, themes, layout, accessibility, and interaction states for implementation and QA review.

@@ -1,0 +1,33 @@
+﻿# Focus Friend QA Engineer Task
+
+- **Task ID:** FF-QA-001
+- **Project name:** Focus Friend
+- **Assigned agent:** QA Engineer
+- **Objective:** Independently review the complete initial implementation against requirements and create evidence-based initial findings.
+- **Required inputs:**
+  - `TEAM_RULES.md`
+  - `agents/qa_engineer.md`
+  - `outputs/focus_friend/requirements.md`
+  - `outputs/focus_friend/design_spec.md`
+  - `outputs/focus_friend/interface_contract.md`
+  - `outputs/focus_friend/extension/manifest.json`
+  - `outputs/focus_friend/extension/core.js`
+  - `outputs/focus_friend/extension/background.js`
+  - `outputs/focus_friend/extension/popup.html`
+  - `outputs/focus_friend/extension/popup.css`
+  - `outputs/focus_friend/extension/popup.js`
+- **Dependencies:** UI/UX, extension, and frontend tasks in IN_REVIEW.
+- **Expected deliverables:**
+  - `outputs/focus_friend/qa/test_plan.md`
+  - `outputs/focus_friend/qa/qa_report_v1.md`
+  - `outputs/focus_friend/qa/automated_tests.js` if practical
+- **Acceptance criteria:**
+  - Evaluate every requirement as PASS, FAIL, PARTIAL, or NOT_TESTED.
+  - Verify manifest and source file structure.
+  - Inspect timer transitions, persistence, daily counting, themes, accessibility, and privacy.
+  - Report defects with severity, evidence, reproduction, expected behavior, and responsible agent.
+  - Clearly distinguish static inspection from browser testing.
+  - If no defects exist, identify a genuine justified improvement and recommend it.
+- **Status:** DONE
+- **Revision number:** 0
+- **Completion notes:** Initial source review completed. Deliverables: `outputs/focus_friend/qa/test_plan.md` and `outputs/focus_friend/qa/qa_report_v1.md`. Report contains requirement-by-requirement results and two evidence-based findings. Chrome/browser and visual verification were unavailable; no production source changed.

@@ -1,0 +1,76 @@
+<svg id="catStatesSvg" xmlns="http://www.w3.org/2000/svg" width="160" height="112" viewBox="0 0 160 112" role="img" aria-labelledby="catStatesTitle catStatesDesc">
+  <title id="catStatesTitle">Focus Friend cat states</title>
+  <desc id="catStatesDesc">Original cat illustration with idle, focusing, resting, and completed expressions.</desc>
+
+  <!-- Idle: seated, soft ears, neutral curious eyes -->
+  <g id="catIdle" aria-label="Idle cat" aria-hidden="false">
+    <ellipse cx="80" cy="100" rx="55" ry="7" fill="#DCCFC0" opacity=".55"/>
+    <path d="M39 87C39 65 48 48 80 48C112 48 121 65 121 87C121 99 108 104 80 104C52 104 39 99 39 87Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M48 56L43 25L67 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M112 56L117 25L93 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M48 48L47 34L58 43Z" fill="#F3B0BE"/>
+    <path d="M112 48L113 34L102 43Z" fill="#F3B0BE"/>
+    <ellipse cx="80" cy="67" rx="40" ry="31" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <ellipse cx="65" cy="65" rx="4" ry="6" fill="#554B57"/>
+    <ellipse cx="95" cy="65" rx="4" ry="6" fill="#554B57"/>
+    <path d="M76 77L80 81L84 77Z" fill="#E89AAF" stroke="#554B57" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 81V86M80 86C77 89 73 89 70 86M80 86C83 89 87 89 90 86" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+    <path d="M56 77L35 72M56 82L33 84M104 77L125 72M104 82L127 84" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Focusing: alert eyes, study glasses, upright body -->
+  <g id="catFocusing" aria-label="Focusing cat" aria-hidden="true" style="display:none">
+    <ellipse cx="80" cy="100" rx="55" ry="7" fill="#DCCFC0" opacity=".55"/>
+    <path d="M39 87C39 65 48 48 80 48C112 48 121 65 121 87C121 99 108 104 80 104C52 104 39 99 39 87Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M48 56L43 25L67 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M112 56L117 25L93 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M48 48L47 34L58 43Z" fill="#F3B0BE"/>
+    <path d="M112 48L113 34L102 43Z" fill="#F3B0BE"/>
+    <ellipse cx="80" cy="67" rx="40" ry="31" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <circle cx="64" cy="65" r="10" fill="#DDE9DA" stroke="#554B57" stroke-width="3"/>
+    <circle cx="96" cy="65" r="10" fill="#DDE9DA" stroke="#554B57" stroke-width="3"/>
+    <path d="M74 65H86M54 62L44 59M106 62L116 59" fill="none" stroke="#554B57" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="64" cy="65" r="2" fill="#554B57"/>
+    <circle cx="96" cy="65" r="2" fill="#554B57"/>
+    <path d="M76 77L80 81L84 77Z" fill="#E89AAF" stroke="#554B57" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 81V86M80 86C77 89 73 89 70 86M80 86C83 89 87 89 90 86" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+    <path d="M56 77L35 72M56 82L33 84M104 77L125 72M104 82L127 84" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Resting: closed eyes, tilted relaxed posture, scarf -->
+  <g id="catResting" aria-label="Resting cat" aria-hidden="true" style="display:none">
+    <ellipse cx="80" cy="100" rx="55" ry="7" fill="#DCCFC0" opacity=".55"/>
+    <path d="M42 87C42 68 50 52 80 52C110 52 118 68 118 87C118 98 106 103 80 103C54 103 42 98 42 87Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M48 56L43 25L67 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M112 56L117 25L93 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M48 48L47 34L58 43Z" fill="#E8DFF7"/>
+    <path d="M112 48L113 34L102 43Z" fill="#E8DFF7"/>
+    <ellipse cx="80" cy="67" rx="40" ry="31" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M56 65C60 69 68 69 72 65M88 65C92 69 100 69 104 65" fill="none" stroke="#554B57" stroke-width="3" stroke-linecap="round"/>
+    <path d="M76 77L80 81L84 77Z" fill="#E89AAF" stroke="#554B57" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 81V86M77 89C79 91 81 91 83 89" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+    <path d="M45 82C61 91 99 91 115 82L112 94C96 101 64 101 48 94Z" fill="#B9A7DC" stroke="#554B57" stroke-width="3"/>
+    <path d="M56 77L35 72M56 82L33 84M104 77L125 72M104 82L127 84" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Completed: smile, raised paws, celebratory spark -->
+  <g id="catCompleted" aria-label="Completed cat" aria-hidden="true" style="display:none">
+    <ellipse cx="80" cy="100" rx="55" ry="7" fill="#DCCFC0" opacity=".55"/>
+    <path d="M39 87C39 65 48 48 80 48C112 48 121 65 121 87C121 99 108 104 80 104C52 104 39 99 39 87Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M48 56L43 25L67 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M112 56L117 25L93 43Z" fill="#FFF5E8" stroke="#554B57" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M48 48L47 34L58 43Z" fill="#DDE9DA"/>
+    <path d="M112 48L113 34L102 43Z" fill="#DDE9DA"/>
+    <ellipse cx="80" cy="67" rx="40" ry="31" fill="#FFF5E8" stroke="#554B57" stroke-width="3"/>
+    <path d="M58 64C62 60 68 60 72 64M88 64C92 60 98 60 102 64" fill="none" stroke="#554B57" stroke-width="3" stroke-linecap="round"/>
+    <path d="M76 77L80 81L84 77Z" fill="#E89AAF" stroke="#554B57" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 81V86M80 86C74 93 68 90 68 86M80 86C86 93 92 90 92 86" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+    <path d="M50 73C44 68 40 62 43 55M110 73C116 68 120 62 117 55" fill="none" stroke="#554B57" stroke-width="3" stroke-linecap="round"/>
+    <path d="M43 55L39 49M43 55L50 52M117 55L121 49M117 55L110 52" fill="none" stroke="#554B57" stroke-width="3" stroke-linecap="round"/>
+    <path d="M56 77L35 72M56 82L33 84M104 77L125 72M104 82L127 84" fill="none" stroke="#554B57" stroke-width="2" stroke-linecap="round"/>
+    <g id="catCompletedFace" fill="#97B79A" stroke="#557A5B" stroke-width="2">
+      <path d="M135 34L138 41L145 44L138 47L135 54L132 47L125 44L132 41Z"/>
+      <path d="M27 36L29 41L34 43L29 45L27 50L25 45L20 43L25 41Z"/>
+    </g>
+  </g>
+</svg>

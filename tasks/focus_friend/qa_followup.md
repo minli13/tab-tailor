@@ -1,0 +1,26 @@
+﻿# Focus Friend QA Follow-up
+
+- **Task ID:** FF-QA-002
+- **Project name:** Focus Friend
+- **Assigned agent:** QA Engineer
+- **Objective:** Verify both initial defects are resolved and perform a final source-integrity review.
+- **Required inputs:**
+  - `outputs/focus_friend/qa/qa_report_v1.md`
+  - `tasks/focus_friend/frontend_revision.md`
+  - `tasks/focus_friend/extension_revision.md`
+  - `outputs/focus_friend/requirements.md`
+  - `outputs/focus_friend/design_spec.md`
+  - `outputs/focus_friend/interface_contract.md`
+  - Complete revised extension source
+- **Dependencies:** FF-FE-REV-001 and FF-EXT-REV-001 in IN_REVIEW.
+- **Expected deliverables:**
+  - `outputs/focus_friend/qa/qa_report_v2.md`
+  - `outputs/focus_friend/qa/final_review.md`
+- **Acceptance criteria:**
+  - Reevaluate FF-QA-001 and FF-QA-002 with evidence.
+  - Check revised source for regressions.
+  - Run all available static checks; disclose unavailable browser checks.
+  - Assign final status APPROVED, APPROVED_WITH_LIMITATIONS, or REVISION_REQUIRED.
+- **Status:** DONE
+- **Revision number:** 1
+- **Completion notes:** Follow-up review complete. Deliverables: `outputs/focus_friend/qa/qa_report_v2.md` and `outputs/focus_friend/qa/final_review.md`. FF-QA-001 and FF-QA-002 are resolved by source inspection; static checks passed. Browser/visual/runtime behavior remains untested. Final status: APPROVED_WITH_LIMITATIONS.

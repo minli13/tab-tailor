@@ -1,0 +1,21 @@
+# Focus Friend Frontend Revision
+
+- **Task ID:** FF-FE-REV-001
+- **Project name:** Focus Friend
+- **Assigned agent:** Frontend Developer
+- **Objective:** Resolve FF-QA-001 in the popup interface.
+- **Required inputs:**
+  - `outputs/focus_friend/qa/qa_report_v1.md`
+  - `outputs/focus_friend/extension/popup.css`
+  - `outputs/focus_friend/design_spec.md`
+- **Dependencies:** FF-QA-001 finding.
+- **Expected deliverables:**
+  - Updated `outputs/focus_friend/extension/popup.css`
+  - Updated `outputs/focus_friend/development/frontend_notes.md` describing the revision
+- **Acceptance criteria:**
+  - A visibly focused theme radio card has a 3px `#4A70A8` focus ring with 2px offset.
+  - Focus styling is distinct from the checked selection state.
+  - Existing themes and layout remain unchanged.
+- **Status:** DONE
+- **Revision number:** 1
+- **Completion notes:** Resolved FF-QA-001 by adding the visible focus ring to theme cards while retaining checked-state styling and layout. Changed paths: `outputs/focus_friend/extension/popup.css` and `outputs/focus_friend/development/frontend_notes.md`. Ready for review; browser verification was not run.
