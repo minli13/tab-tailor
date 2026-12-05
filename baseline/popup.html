@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Focus Friend</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">A LITTLE SPACE TO FOCUS</p>
+          <h1>Focus Friend</h1>
+        </div>
+        <button class="icon-button" id="settings-toggle" type="button" aria-label="Open settings" aria-expanded="false" title="Settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.3a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4Zm9 4.8v-2.2l-2.2-.7a7.2 7.2 0 0 0-.7-1.7l1.1-2-1.6-1.6-2 1.1a7.2 7.2 0 0 0-1.7-.7L13.2 3h-2.4l-.7 2.3a7.2 7.2 0 0 0-1.7.7l-2-1.1-1.6 1.6 1.1 2a7.2 7.2 0 0 0-.7 1.7L3 10.8v2.4l2.3.7c.1.6.4 1.2.7 1.7l-1.1 2 1.6 1.6 2-1.1c.5.3 1.1.6 1.7.7l.7 2.2h2.4l.7-2.2c.6-.1 1.2-.4 1.7-.7l2 1.1 1.6-1.6-1.1-2c.3-.5.6-1.1.7-1.7L21 13.1Z"/></svg>
+        </button>
+      </header>
+
+      <section class="companion" aria-label="Your cat companion">
+        <div class="cat-wrap" id="cat-wrap" data-expression="idle">
+          <svg class="cat" viewBox="0 0 120 108" role="img" aria-labelledby="cat-title">
+            <title id="cat-title">A cozy cat</title>
+            <path class="tail" d="M88 79c18 3 23-10 17-18-4-5-11-3-10 2" />
+            <path class="body" d="M28 72c0-19 14-31 32-31s32 12 32 31v9H28z" />
+            <path class="ear" d="m31 46 1-25 22 17m13 0 22-17 1 25" />
+            <path class="face" d="M31 43c0-17 12-29 29-29s29 12 29 29v18c0 17-12 28-29 28S31 78 31 61z" />
+            <path class="inner-ear" d="m38 37 1-9 10 9m24 0 10-9 1 9" />
+            <g class="eyes"><ellipse cx="48" cy="53" rx="2.5" ry="3.5"/><ellipse cx="72" cy="53" rx="2.5" ry="3.5"/></g>
+            <g class="sleep-eyes"><path d="M44 53q4 4 8 0m16 0q4 4 8 0"/></g>
+            <path class="nose" d="m57 61 3 2 3-2z" />
+            <path class="mouth" d="M60 63v3m0 0q-4 4-7 0m7 0q4 4 7 0" />
+            <g class="whiskers"><path d="m40 61-13-2m13 6-13 2m53-6 13-2m-13 8 13 2"/></g>
+            <path class="cheek" d="M38 61q5-3 9 0m26 0q5-3 9 0" />
+            <path class="completed-star" d="m97 21 2.5 5.5 6 .5-4.5 4 1.5 6-5.5-3-5 3 1-6-4-4 6-.5z" />
+            <path class="rest-z" d="M94 42h10l-9 8h9" />
+          </svg>
+          <span class="cat-caption" id="cat-caption">Ready when you are</span>
+        </div>
+      </section>
+
+      <section class="timer-card" aria-labelledby="timer-mode">
+        <p class="mode-label" id="timer-mode">FOCUS TIME</p>
+        <p class="timer" id="timer" role="timer" aria-live="off">25:00</p>
+        <p class="message" id="message" aria-live="polite">One small step at a time.</p>
+        <div class="controls">
+          <button class="button primary" id="start-pause" type="button">Start focusing</button>
+          <button class="button secondary" id="reset" type="button" aria-label="Reset timer">Reset</button>
+        </div>
+      </section>
+
+      <footer class="session-footer">
+        <span class="paw" aria-hidden="true">✿</span>
+        <span><strong id="session-count">0</strong> focus sessions today</span>
+      </footer>
+
+      <section class="settings" id="settings" aria-label="Timer and appearance settings" hidden>
+        <div class="settings-heading"><h2>Your preferences</h2><button type="button" id="settings-close" class="text-button">Done</button></div>
+        <div class="duration-fields">
+          <label>Focus <span class="input-wrap"><input id="focus-duration" type="number" min="1" max="180" inputmode="numeric"><span>min</span></span></label>
+          <label>Break <span class="input-wrap"><input id="break-duration" type="number" min="1" max="60" inputmode="numeric"><span>min</span></span></label>
+        </div>
+        <fieldset class="themes">
+          <legend>Color mood</legend>
+          <label class="theme-choice"><input type="radio" name="theme" value="pink"><span class="swatch pink"></span>Pink</label>
+          <label class="theme-choice"><input type="radio" name="theme" value="lavender"><span class="swatch lavender"></span>Lavender</label>
+          <label class="theme-choice"><input type="radio" name="theme" value="sage"><span class="swatch sage"></span>Sage</label>
+        </fieldset>
+        <p class="settings-note">Duration changes apply to the next reset or phase.</p>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
